@@ -1,4 +1,4 @@
-NoPayStation - release 01 December 2026
+NoPayStation - release 02 December 2026
 
 |  Dataset  |Valid entries|Pending entries|
 |-----------|-------------|---------------|
